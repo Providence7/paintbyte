@@ -85,7 +85,12 @@ export default function ProjectDetail() {
         <h1 className="font-display text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
           {project.title}
         </h1>
-        <ShareButton projectId={project._id} variant="label" />
+      <ShareButton
+  projectId={project._id}
+  beforeImage={project.beforeImage}
+  afterImage={project.afterImage || project.images?.[0]}
+  title={project.title}
+/>
       </div>
 
       <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs text-stone">
