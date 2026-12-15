@@ -1,15 +1,9 @@
 import { useState } from 'react'
 
 function buildShareUrl(projectId) {
-  let apiBase = (import.meta.env.VITE_API_URL || 'http://localhost:5000/api').trim()
+  const apiBase = (import.meta.env.VITE_API_URL || 'http://localhost:5000/api').trim()
 
-  // Guard against missing protocol or stray leading dot
-  apiBase = apiBase.replace(/^\.+/, '')
-  if (!/^https?:\/\//i.test(apiBase)) {
-    apiBase = `https://${apiBase}`
-  }
-
-  // Strip trailing slashes and a trailing /api segment only
+  // Strip trailing slashes, then only a trailing /api segment
   const origin = apiBase.replace(/\/+$/, '').replace(/\/api$/, '')
 
   return `${origin}/share/project/${projectId}`
