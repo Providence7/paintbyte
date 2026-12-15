@@ -8,6 +8,7 @@ import Home from './pages/Home.jsx'
 import Portfolio from './pages/Portfolio.jsx'
 import ProjectDetail from './pages/ProjectDetail.jsx'
 import Contact from './pages/Contact.jsx'
+import ColourChart from './pages/ColourChart.jsx'
 import AdminLogin from './pages/admin/AdminLogin.jsx'
 import AdminDashboard from './pages/admin/AdminDashboard.jsx'
 import AdminProjectForm from './pages/admin/AdminProjectForm.jsx'
@@ -134,6 +135,7 @@ export default function App() {
           <Route path="/studio" element={<DesignStudio3D />} />
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/portfolio/:id" element={<ProjectDetail />} />
+          <Route path="/colours" element={<ColourChart />} />
           <Route path="/contact" element={<Contact />} />
 
           {/* Admin Routes */}
